@@ -1,6 +1,6 @@
 /* Metais 3D CCB — service worker. Ao publicar uma versão nova, mude CACHE_NAME.
    Os caches de hinos e sons baixados pelo usuário não são apagados. */
-const CACHE_NAME = 'metais-3d-ccb-v1.0.0';
+const CACHE_NAME = 'metais-3d-ccb-v1.0.1';
 const KEEP = [CACHE_NAME, 'metais-3d-ccb-hinos', 'metais-3d-ccb-sons'];
 const CORE = ['./', './index.html', './style.css', './manifest.json', './privacidade.html',
   './hinos/index.json', './samples/trumpet/index.json', './samples/french-horn/index.json',
